@@ -29,4 +29,4 @@ I have a strong interest in **Data Science**, **Artificial Intelligence**, **Mac
 
 ### 📫 Connect With Me
 - GitHub: [@kalashwanjari](https://github.com/kalashwanjari)
-<!-- Add your LinkedIn / Email / Portfolio links here -->
+- LinkedIn: [kalash-wanjari-1bb06232a](https://www.linkedin.com/in/kalash-wanjari-1bb06232a)
