@@ -9,7 +9,6 @@ I have a strong interest in **Data Science**, **Artificial Intelligence**, **Mac
 ### 🎯 Current Focus
 - Strengthening programming, problem-solving, and core technical skills
 - Building innovative, real-world projects across AI/ML, Software Development, and IoT
-- Preparing for **GATE 2028**
 
 ---
 
